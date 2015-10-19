@@ -15,4 +15,8 @@ conda install numpy scipy matplotlib
 * In a terminal, change directories into the top-level shampoo directory
 * Create a file there like [this example script](https://gist.github.com/bmorris3/929b5748c1f40d3c4a40) to run shampoo. 
 
+### Data
+
+Some data are accessible via anonymous ftp via this [Motility at Caltech](http://motility.caltech.edu/database/database.html) page.
+
 More docs to come!
